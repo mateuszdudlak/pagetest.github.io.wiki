@@ -1,0 +1,1 @@
+* [Home](https://github.com/mateuszdudlak/pagetest.github.io/wiki)
